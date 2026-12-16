@@ -29,6 +29,8 @@ My contribution calendar is a growing collection of yearly pixel art. Nine calen
 | 2025 | **Hello · Sparkles** |
 | 2026 | **0xMATRIX × Matrix Rain** |
 
+**Jump to a year:** [2018](https://github.com/0xmax-io?from=2018-01-01&to=2018-12-31) · [2019](https://github.com/0xmax-io?from=2019-01-01&to=2019-12-31) · [2020](https://github.com/0xmax-io?from=2020-01-01&to=2020-12-31) · [2021](https://github.com/0xmax-io?from=2021-01-01&to=2021-12-31) · [2022](https://github.com/0xmax-io?from=2022-01-01&to=2022-12-31) · [2023](https://github.com/0xmax-io?from=2023-01-01&to=2023-12-31) · [2024](https://github.com/0xmax-io?from=2024-01-01&to=2024-12-31) · [2025](https://github.com/0xmax-io?from=2025-01-01&to=2025-12-31) · [2026](https://github.com/0xmax-io?from=2026-01-01&to=2026-12-31)
+
 [View all pieces, previews and generators →](https://github.com/0xmax-io/matrix-contribution-art)
 
 > Decorative contribution history, not a measure of real development work. As the calendar rolls forward and new contributions arrive, the pattern can shift.
